@@ -1,0 +1,55 @@
+name = input("Hello. What is your name? : ")
+weight = int(input(f"Well then, {name}, can you tell me your current planetary weight, so I may measure how much you'll weigh on each respective planet you will be going to?"))
+
+#____________________________________________________________________________________________________________________________________________________________________________________
+#this is all of my old code
+
+#Earth = 1.00
+#Mercury = .90
+#Venus = .91
+#Mars = .38
+#Jupiter = 2.34
+#Saturn = 1.06
+#Uranus = .92
+#Neptune = 1.19
+#Pluto = .063
+#
+#Earth_weight = Earth * weight
+#Mercury_weight = Mercury * weight
+#Venus_weight = Venus * weight
+#Mars_weight = Mars * weight
+#Jupiter_weight = Jupiter * weight
+#Saturn_weight = Saturn * weight
+#Uranus_weight = Uranus * weight
+#Neptune_weight = Neptune * weight
+#Pluto_weight = Pluto * weight
+#
+#print(f"Your weight on the planet Earth is going to be {Earth_weight}")
+#print(f"Your weight on the planet Mercury is going to be {Mercury_weight}")
+#print(f"Your weight on the planet Venus is going to be {Venus_weight}")
+#print(f"Your weight on the planet Mars is going to be {Mars_weight}")
+#print(f"Your weight on the planet Jupiter is going to be {Jupiter_weight}")
+#print(f"Your weight on the planet Saturn is going to be {Saturn_weight}")
+#print(f"Your weight on the planet Uranus is going to be {Uranus_weight}")
+#print(f"Your weight on the planet Neptune is going to be {Neptune_weight}")
+#print(f"Your weight on the planet Pluto is going to be {Pluto_weight}")
+
+#This, is the code that AI wrote to improve and simplify
+#____________________________________________________________________________________________________________________________________________________________________________________
+
+planet_factors = {
+    "Earth": 1.00,
+    "Mercury": 0.90,
+    "Venus": 0.91,
+    "Mars": 0.38,
+    "Jupiter": 2.34,
+    "Saturn": 1.06,
+    "Uranus": 0.92,
+    "Neptune": 1.19,
+    "Pluto": 0.063,
+}
+
+for planet, factor in planet_factors.items():
+    weight_on_planet = factor * weight
+    rounded_weight = f"{weight_on_planet:.2f}"
+    print(f"Your weight on {planet} will be {rounded_weight}")
